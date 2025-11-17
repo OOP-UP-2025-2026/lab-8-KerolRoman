@@ -1,5 +1,5 @@
 package ua.opnu;
-
+/// 24312
 public class Main {
 
     public static void main(String[] args) {
